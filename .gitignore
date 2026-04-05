@@ -1,0 +1,22 @@
+# Environment
+.env
+*.env
+
+# Node
+node_modules/
+backend/data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Build outputs
+frontend/dist/
+android-app/app/build/
+android-app/.gradle/
+android-app/local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
